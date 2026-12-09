@@ -10,8 +10,9 @@ Senior full stack developer (**Laravel, Vue.js, React**) building AI features th
 
 #### Featured projects
 
-<a href="https://github.com/calebhphp/event-kiosk"><img src="https://raw.githubusercontent.com/calebhphp/event-kiosk/main/docs/screenshots/menu-cardio.png" width="49%" alt="LunchBox ordering kiosk"></a>
-<a href="https://github.com/calebhphp/event-memory-game"><img src="https://raw.githubusercontent.com/calebhphp/event-memory-game/main/docs/screenshots/board-vertice.png" width="49%" alt="Memory game board"></a>
+<a href="https://github.com/calebhphp/event-kiosk"><img src="https://raw.githubusercontent.com/calebhphp/event-kiosk/main/docs/screenshots/attract-orbita.png" width="32%" alt="LunchBox ordering kiosk"></a>
+<a href="https://github.com/calebhphp/event-photo-booth"><img src="https://raw.githubusercontent.com/calebhphp/event-photo-booth/main/docs/screenshots/attract-canhamo.png" width="32%" alt="Photo booth attract screen"></a>
+<a href="https://github.com/calebhphp/event-memory-game"><img src="https://raw.githubusercontent.com/calebhphp/event-memory-game/main/docs/screenshots/board-pixel.png" width="32%" alt="Memory game board"></a>
 
 | Project | What it is | Stack |
 |---|---|---|
