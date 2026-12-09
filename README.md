@@ -11,8 +11,12 @@ Senior full stack developer (**Laravel, Vue.js, React**) building AI features th
 
 | Project | What it is | Stack |
 |---|---|---|
-| [bsky-video-downloader](https://github.com/calebhphp/bsky-video-downloader) | Converts Bluesky videos from M3U8 to MP4 | PHP · FFmpeg · Tailwind |
+| [nr-assistant](https://github.com/calebhphp/nr-assistant) | AI assistant that answers questions about Brazilian workplace safety rules and cites the exact page | Laravel · Vue · PostgreSQL · Claude API |
+| [event-kiosk](https://github.com/calebhphp/event-kiosk) | Self-service meal ordering for event booths: rotating menu, buffet screen, printed tickets | PHP · SQLite |
+| [event-photo-booth](https://github.com/calebhphp/event-photo-booth) | Webcam booth that emails guests a framed photo and collects consented sign-ups | PHP · JavaScript · PHPMailer |
 | [anamnese-digital](https://github.com/calebhphp/anamnese-digital) | 10-step intake wizard for personal trainers, with auto-save and webhooks | Laravel · MySQL |
+| [laravel-auth-starter](https://github.com/calebhphp/laravel-auth-starter) | Tested account features (sign-up, login, profile with photo) on Docker | Laravel 12 · MySQL · Docker |
+| [bsky-video-downloader](https://github.com/calebhphp/bsky-video-downloader) | Converts Bluesky videos from M3U8 to MP4 | PHP · FFmpeg · Tailwind |
 
 #### Stack
 
